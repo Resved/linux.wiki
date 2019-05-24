@@ -57,3 +57,9 @@ ip r a 172.19.18.22/32 via 172.20.2.22
 ps Haxwwo stat,pid,ppid,user,wchan:25,command | grep -e "^STAT" -e "^D" -e "^Z"
 
 rbd --keyring /etc/ceph/ceph.client.gdwo.i.keyring --id gdwo.i map gdpool1/gns3-poc
+xxxxxxxxxxxxx
+
+tcpdump -i eth0 -n port 67 and port 68
+11:44:24.344793 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from 8e:2e:7d:5e:f9:73, length 300
+
+
