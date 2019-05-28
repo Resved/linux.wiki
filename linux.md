@@ -62,4 +62,9 @@ xxxxxxxxxxxxx
 tcpdump -i eth0 -n port 67 and port 68
 11:44:24.344793 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from 8e:2e:7d:5e:f9:73, length 300
 
+xxx
+HISTTIMEFORMAT="%d/%m/%y %T "
 
+Or, to make the change permanent for the current user:
+echo 'export HISTTIMEFORMAT="%d/%m/%y %T "' >> ~/.bashrc
+source ~/.bashrc
