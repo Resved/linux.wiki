@@ -68,3 +68,8 @@ HISTTIMEFORMAT="%d/%m/%y %T "
 Or, to make the change permanent for the current user:
 echo 'export HISTTIMEFORMAT="%d/%m/%y %T "' >> ~/.bashrc
 source ~/.bashrc
+
+xxx
+ echo "tsttttttttttttttt" | nc -w1 -t 10.204.80.182 5060
+
+xx
