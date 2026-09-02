@@ -1,1 +1,3 @@
 The "sweet spot" of cognitive involvement refers to the ideal state of mental engagement where a task is neither too easy (leading to boredom) nor too difficult (leading to anxiety and cognitive overload). In psychology, neuroscience, and UX design, finding this balance is critical to unlocking peak human performance, sustained attention, and deep learning.
+
+https://www.pnas.org/doi/10.1073/pnas.0706929105
